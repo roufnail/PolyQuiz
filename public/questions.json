@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "categorie": "F1",
+    "libelle": "Combien de fois Lewis Hamilton a-t-il remporté le Championnat du Monde de Formule 1 ?",
+    "options": ["5", "6", "7", "8"],
+    "bonne_reponse": "7"
+  },
+  {
+    "id": 2,
+    "categorie": "F1",
+    "libelle": "Quelle écurie a dominé la saison F1 2023 avec 21 victoires sur 22 courses ?",
+    "options": ["Mercedes", "Ferrari", "Red Bull Racing", "McLaren"],
+    "bonne_reponse": "Red Bull Racing"
+  },
+  {
+    "id": 3,
+    "categorie": "MotoGP",
+    "libelle": "Quel pilote détient le record du plus grand nombre de titres mondiaux MotoGP ?",
+    "options": ["Valentino Rossi", "Marc Márquez", "Jorge Lorenzo", "Giacomo Agostini"],
+    "bonne_reponse": "Giacomo Agostini"
+  },
+  {
+    "id": 4,
+    "categorie": "MotoGP",
+    "libelle": "Sur quel circuit se déroule le Grand Prix d'Italie de MotoGP, surnommé 'le Temple de la Vitesse' ?",
+    "options": ["Misano", "Mugello", "Monza", "Imola"],
+    "bonne_reponse": "Mugello"
+  },
+  {
+    "id": 5,
+    "categorie": "NBA",
+    "libelle": "Quel joueur NBA détient le record de points en carrière (toutes saisons confondues) ?",
+    "options": ["Michael Jordan", "Kobe Bryant", "LeBron James", "Kareem Abdul-Jabbar"],
+    "bonne_reponse": "LeBron James"
+  },
+  {
+    "id": 6,
+    "categorie": "NBA",
+    "libelle": "Quelle franchise NBA a remporté le plus de championnats dans l'histoire de la ligue ?",
+    "options": ["Chicago Bulls", "Los Angeles Lakers", "Boston Celtics", "Golden State Warriors"],
+    "bonne_reponse": "Boston Celtics"
+  },
+  {
+    "id": 7,
+    "categorie": "Manga/Anime",
+    "libelle": "Quel est le vrai nom du personnage connu sous le pseudonyme 'L' dans Death Note ?",
+    "options": ["Lawliet", "Ryuzaki", "Rue Ryuzaki", "L Lawliet"],
+    "bonne_reponse": "L Lawliet"
+  },
+  {
+    "id": 8,
+    "categorie": "Manga/Anime",
+    "libelle": "Dans 'Fullmetal Alchemist: Brotherhood', quel organe Edward Elric sacrifie-t-il pour ramener son frère ?",
+    "options": ["Son bras gauche", "Son bras droit", "Sa jambe droite", "Son œil droit"],
+    "bonne_reponse": "Son bras droit"
+  },
+  {
+    "id": 9,
+    "categorie": "Manga/Anime",
+    "libelle": "Quel est le meilleur manga all time que vous imposerer a votre descendance pour qu`il apprennent de bonne lecon de vie ?",
+    "options": ["Dragon Ball Z", "Naruto", "Solo Leveling", "One Piece"],
+    "bonne_reponse": "Naruto"
+  },
+  {
+    "id": 10,
+    "categorie": "F1",
+    "libelle": "Quelle est la longueur approximative du Circuit de Monaco, le plus court du calendrier F1 ?",
+    "options": ["2,8 km", "3,3 km", "3,9 km", "4,4 km"],
+    "bonne_reponse": "3,3 km"
+  }
+]
