@@ -1,22 +1,22 @@
-# PolyQuiz – Plateforme Interactive de Quiz
+ PolyQuiz – Plateforme Interactive de Quiz
 
 Application SPA développée avec React + Vite — TP Ingénierie Front-End Avancée (AHMADOU ROUFAI_IC4_SEC).
 
-## Prérequis
+ Prérequis
 
 - Node.js ≥ 18
 - npm ≥ 9
 
-## Installation et lancement
+ Installation et lancement
 
-```bash
+ bash
 npm install
 npm run dev
 ```
 
-Accès : **http://localhost:5173**
+Accès : http://localhost:5173
 
-## Structure du projet
+ Structure du projet
 
 ```
 src/
@@ -37,14 +37,3 @@ src/
 public/
 └── questions.json            # Jalon 1 : API simulée (10 questions)
 ```
-
-## Jalons implémentés
-
-| Jalon | Description | Points |
-|-------|-------------|--------|
-| 1 | `useFetch(url)` — data / loading / error | 3 pts |
-| 2 | `UserContext` + `UserProvider` + `useUser()` | 4 pts |
-| 3 | `<ProtectedRoute>` + `<Navigate>` | 4 pts |
-| 4 | `useReducer` + `quizReducer` (START / ANSWER / FINISH) | 5 pts |
-| 5 | `useRef` chronomètre + `useMemo` ratio + toggle thème | 4 pts |
-
