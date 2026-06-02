@@ -1,34 +1,23 @@
-/**
- * État initial du moteur de quiz.
- */
 export const initialState = {
-  statut:          "attente",  // "attente" | "en_cours" | "termine"
-  indexQuestion:   0,
-  score:           0,
-  reponsesChoisies: [],        // [{ id, reponse, correcte }]
+  statut:           "attente",
+  indexQuestion:    0,
+  score:            0,
+  reponsesChoisies: [],
 };
 
-/**
- * Reducer du quiz.
- * Actions supportées : START_QUIZ | ANSWER_QUESTION | FINISH_QUIZ
- */
 export function quizReducer(state, action) {
   switch (action.type) {
-
     case "START_QUIZ":
       return { ...initialState, statut: "en_cours" };
 
     case "ANSWER_QUESTION": {
       const { question, reponseChoisie } = action.payload;
-      const correcte = reponseChoisie === question.bonne_reponse;
+      const correcte = reponseChoisie === question.correctAnswer || reponseChoisie === question.bonne_reponse;
       return {
         ...state,
-        score:           correcte ? state.score + 1 : state.score,
-        indexQuestion:   state.indexQuestion + 1,
-        reponsesChoisies: [
-          ...state.reponsesChoisies,
-          { id: question.id, reponse: reponseChoisie, correcte },
-        ],
+        score:            correcte ? state.score + 1 : state.score,
+        indexQuestion:    state.indexQuestion + 1,
+        reponsesChoisies: [...state.reponsesChoisies, { id: question._id || question.id, reponse: reponseChoisie, correcte }],
       };
     }
 

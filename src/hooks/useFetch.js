@@ -1,10 +1,5 @@
 import { useState, useEffect } from "react";
 
-/**
- * Custom Hook : useFetch
- * Abstrait la logique réseau et expose { data, loading, error }.
- * @param {string} url - L'URL à fetcher
- */
 function useFetch(url) {
   const [data,    setData]    = useState(null);
   const [loading, setLoading] = useState(true);
@@ -12,31 +7,29 @@ function useFetch(url) {
 
   useEffect(() => {
     if (!url) return;
-
-    let cancelled = false; // évite les mises à jour sur composant démonté
+    let cancelled = false;
 
     setLoading(true);
     setError(null);
 
-    fetch(url)
+    // Injecter le token JWT si présent
+    const token = localStorage.getItem("pq_token");
+    const headers = { "Content-Type": "application/json" };
+    if (token) headers["Authorization"] = `Bearer ${token}`;
+
+    fetch(url, { headers })
       .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status} : ${res.statusText}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
       })
       .then((json) => {
-        if (!cancelled) {
-          setData(json);
-          setLoading(false);
-        }
+        if (!cancelled) { setData(json); setLoading(false); }
       })
       .catch((err) => {
-        if (!cancelled) {
-          setError(err.message);
-          setLoading(false);
-        }
+        if (!cancelled) { setError(err.message); setLoading(false); }
       });
 
-    return () => { cancelled = true; }; // cleanup
+    return () => { cancelled = true; };
   }, [url]);
 
   return { data, loading, error };
